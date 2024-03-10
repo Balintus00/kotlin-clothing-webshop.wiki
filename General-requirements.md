@@ -4,4 +4,4 @@ The primary goal of the system is to provide a modern clothing webshop functiona
 
 ## Usage of Material3
 
-To improve usability Material3 style is used to design user interfaces. It's rules should be usually followed, and if the design differs from the advised solution of Material3, then it should be always documented with the reason.
+To improve usability Material3 style is used to design user interfaces. Material3 design system's rules should be usually strictly followed. If the UI design differs from the advised solution of Material3, then it should be always documented with the reason of the deviation.
