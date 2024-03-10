@@ -2,6 +2,6 @@
 
 The primary goal of the system is to provide a modern clothing webshop functionality, and it should be built mostly using the Kotlin language. It's also really important to have a high quality solution, so attention should be paid for performance, reliability, security, scalability, usability, maintainability, compatibility.
 
-### Usage of Material3
+## Usage of Material3
 
 To improve usability Material3 style is used to design user interfaces. It's rules should be usually followed, and if the design differs from the advised solution of Material3, then it should be always documented with the reason.
