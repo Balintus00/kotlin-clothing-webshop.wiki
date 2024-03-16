@@ -41,6 +41,7 @@ The user management feature set contains the following screens:
     - Accessible from the top level navigation component
     - The user can see its user data here (first name, last name, date of birth, username, email address)
     - The user can navigate from here to Modify Account Screen and Purchase History Screen
+    - The user can log out from here using the trailing icon on the top app bar of the screen
 
 5. [Modify Account Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=171%3A2068&mode=design&t=cVluMLpTdrbRFyFo-1)
     - Accessible from the Authenticated Profile Screen
