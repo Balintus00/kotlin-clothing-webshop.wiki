@@ -1,5 +1,3 @@
-# General Requirements
-
 ## Goal of the system
 
 The primary goal of the system is to provide a modern clothing webshop functionality, and it should be built mostly using the [Kotlin](https://kotlinlang.org/) language. It's also really important to have a high quality solution, so attention should be paid for performance, reliability, security, scalability, usability, maintainability, compatibility.
