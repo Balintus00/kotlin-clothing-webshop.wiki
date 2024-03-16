@@ -48,8 +48,10 @@ The user management feature set contains the following screens:
     - Accessible from the Authenticated Profile Screen
     - The user can modify its user data here
         - The user can modify its first name, last name, date of birth, username, email address or password
-        - The user needs to also type its previous password
+        - The user needs to also enter its current password
             - If wrong password is given, then the process should fail with appropriate error message
+        - The first name, last name, date of birth, username, email address fields are prefilled with its current values
+        - The password and current password field is empty
         - If the modification process fails with any input validation error, then a snackbar is displayed to the user with specific error message, and also on the related input field the error message is set
             - The error message is active until the user doesn't change its content from the previous wrong value. (If the user changes the wrong input value, and then changes back to the previous wrong value, then the error message must be displayed again on the input field.)
         - If the modification process fails for any other reason, then a snackbar is displayed with a general message to share this information
@@ -63,24 +65,58 @@ The user management feature set contains the following screens:
 
 | Identifier | English value | Hungarian value |
 | --- | --- | --- |
+| unauthenticated_profile_screen_title | Register or sign in to access more features! | Regisztrálj vagy jelentkezz be, hogy hozzáférj minden funkcióhoz! |
+| unauthenticated_profile_screen_description | After signing in, you can buy articles, and see your order history. | Bejelentkezés után vásárolhatsz ruhacikkeket, és megnézheted a vásárlási előzményeid.
+| unauthenticated_profile_screen_login_button_text | Login | Bejelentkezés |
+| unauthenticated_profile_screen_registration_button_text | Register | Regisztráció |
 
 
 ### 2. Login Screen
 
 | Identifier | English value | Hungarian value |
 | --- | --- | --- |
+| login_screen_top_app_bar_title | Login | Bejelentkezés |
+| login_screen_email_text_field_label | Email | Email |
+| login_screen_password_text_field_label | Password | Jelszó |
+| login_screen_login_button_text | Login | Bejelentkezés |
 
 ### 3. Registration Screen
 
 | Identifier | English value | Hungarian value |
 | --- | --- | --- |
+| registration_screen_top_app_bar_title | Registration | Regisztráció |
+| registration_screen_first_name_text_field_label | First name | Keresztnév |
+| registration_screen_last_name_text_field_label | Last name | Vezetéknév (Családnév) |
+| registration_screen_date_of_birth_text_field_label | Date of birth | Születési dátum |
+| registration_screen_username_text_field_label | Username | Felhasználónév |
+| registration_screen_email_text_field_label | Email | Email |
+| registration_screen_password_text_field_label | Password | Jelszó |
+| registration_screen_registration_button_text | Register | Regisztráció |
 
 ### 4. Authenticated Profile Screen
 
 | Identifier | English value | Hungarian value |
 | --- | --- | --- |
+| authenticated_profile_screen_top_app_bar_title | Profile | Profil |
+| authenticated_profile_screen_first_name_user_attribute | First name | Keresztnév |
+| authenticated_profile_screen_last_name_user_attribute | Last name | Vezetéknév (Családnév) |
+| authenticated_profile_screen_date_of_birth_user_attribute | Date of birth | Születési dátum |
+| authenticated_profile_screen_username_user_attribute | Username | Felhasználónév |
+| authenticated_profile_screen_email_user_attribute | Email | Email |
+| registration_screen_modify_account_button_text | Modify account | Felhasználói fiók módosítása |
+| registration_screen_purchase_history_button_text | Purchase history | Vásárlási előzmények |
+
 
 ### 5. Modify Account Screen
 
 | Identifier | English value | Hungarian value |
 | --- | --- | --- |
+| modify_account_screen_top_app_bar_title | Modify account | Felhasználói fiók módosítása |
+| modify_account_screen_first_name_text_field_label | First name | Keresztnév |
+| modify_account_screen_last_name_text_field_label | Last name | Vezetéknév (Családnév) |
+| modify_account_screen_date_of_birth_text_field_label | Date of birth | Születési dátum |
+| modify_account_screen_username_text_field_label | Username | Felhasználónév |
+| modify_account_screen_email_text_field_label | Email | Email |
+| modify_account_screen_password_text_field_label | Password | Jelszó |
+| modify_account_screen_current_password_text_field_label | Current password | Jelenlegi jelszó |
+| modify_account_screen_registration_button_text | Modify account | Módosítás |
