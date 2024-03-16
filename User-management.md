@@ -177,4 +177,39 @@ erDiagram
 
 ## Design
 
-TODO
+### Authentication token
+
+The token that confirms the identity of the user and authorizes it to access protected operations is a JWT. The JWT contains the following user data:
+- first name
+- last name
+- date of birth
+- username
+- email address
+
+To access protected endpoints that requires the user to authenticate itself, the user must include its JWT as a Bearer Authentication Token. The JWT is signed with HMAC-SHA256 algorithm.
+
+### Network communication
+
+The login, registration and logout endpoints are simple HTTP endpoints. The user modification can be done using a GraphQL Mutation. The bearer token is sent back in the response body after successful login or registration.
+
+#### HTTP endpoints
+
+1. Login: `/user/login`
+2. Register: `/user/register`
+3. Logout: `/user/logout`
+
+### Storing the password on the backend
+
+Passwords should be stored as hashes. In this case BCrypt will be used to create the password hashes.
+
+### Handling logout
+
+After a user logs out, its token should be added to a blacklist. This blacklist must be persisted on the backend. To maintain this blacklist, a task must run on the backend daily, that removes expired blacklisted tokens.
+
+### Input validation
+
+Input validation must take place always on the backend, and should take place on the client. The reason why it should take place on the frontend too, is to reduce the load on the backend somewhat.
+
+### Storing the JWT on client side
+
+The JWT must be stored in secure storage or encrypted on the client device.
