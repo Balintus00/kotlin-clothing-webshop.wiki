@@ -56,3 +56,31 @@ The user management feature set contains the following screens:
         - The modification button is only active, if the user fills the required "previous password" field and modifies at least 1 user date input field, and no input field contains such input value, that in the previous attempt deemed wrong
     - If the modification process is successful, the user is navigated to Authenticated Profile Screen, where the modified user details must be displayed
     - The user can navigate back to Authenticated Profile Screen
+
+## Localization
+
+### 1. Unauthenticated Profile Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+
+
+### 2. Login Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+
+### 3. Registration Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+
+### 4. Authenticated Profile Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+
+### 5. Modify Account Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
