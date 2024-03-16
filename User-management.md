@@ -1,5 +1,3 @@
-## User management
-
 ### Goal of the function
 
 Some features requires the user to authenticate itself. With the user management feature set the user can
