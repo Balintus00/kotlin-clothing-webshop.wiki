@@ -5,3 +5,7 @@ The primary goal of the system is to provide a modern clothing webshop functiona
 ## Usage of Material3
 
 To improve usability [Material3](https://m3.material.io/) style is used to design user interfaces. Material3 design system's rules should be usually strictly followed. If the UI design differs from the advised solution of Material3, then it should be always documented with the reason of the deviation.
+
+## Supported languages
+
+The client must support English and Hungarian languages.
