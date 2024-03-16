@@ -25,3 +25,7 @@ Currently all dates will be displayed in ISO date format.
 ### Password text fields
 
 Every password text field must have a trailing icon, that can be used to hide/show the password.
+
+### Waiting for long operations
+
+When the client waits for long operation to finish, it shows displays a progress indicator, and blocks the user to do any action in the application.
