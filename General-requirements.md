@@ -6,12 +6,18 @@ The primary goal of the system is to provide a modern clothing webshop functiona
 
 To improve usability [Material3](https://m3.material.io/) style is used to design user interfaces. Material3 design system's rules should be usually strictly followed. If the UI design differs from the advised solution of Material3, then it should be always documented with the reason of the deviation.
 
-## Supported languages
-
-The client must support English and Hungarian languages.
-
 ## Security
 
 ### Rate limiting on the backend
 
 A client can send **maximum 100 request per minute to the backend.**
+
+## Client specific requirements
+
+### Supported languages
+
+The client must support English and Hungarian languages.
+
+### Displaying dates
+
+Currently all dates will be displayed in ISO date format.
