@@ -21,3 +21,7 @@ The client must support English and Hungarian languages.
 ### Displaying dates
 
 Currently all dates will be displayed in ISO date format.
+
+### Password text fields
+
+Every password text field must have a trailing icon, that can be used to hide/show the password.
