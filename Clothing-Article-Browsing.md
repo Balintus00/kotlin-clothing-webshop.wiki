@@ -2,6 +2,8 @@
 
 ### Goal of the function
 
+The goal of the function is to provide the possibility to the user the explore the available clothing articles of the webshop.
+
 ### Screens
 
 The clothing article browsing feature set contains the following screens:
