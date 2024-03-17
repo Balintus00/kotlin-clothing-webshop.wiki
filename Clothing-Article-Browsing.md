@@ -156,3 +156,7 @@ Possible values of **productGroupName** attribute:
 ## Design
 
 TODO
+
+## Future ideas
+
+- Support available sizes
