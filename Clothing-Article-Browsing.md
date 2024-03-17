@@ -168,9 +168,39 @@ Possible values of **garmentGroupName** attribute:
 1. Woven/Jersey/Knitted mix Baby
 1. Other
 
-## Design
+### Localization
 
 TODO
+
+## Design
+
+### Operations of the backend
+
+The backend provides the following operations:
+
+1. Get recommended clothing articles
+    - pagination is supported (last item's ID must be sent)
+    - the results are sent in descending order of recommendation score.
+
+2. Search articles
+    - pagination is supported (last item's ID must be sent)
+    - the results are sent in descending order of article creation date.
+
+### Network protocol
+
+Every operation of the backend is available using GraphQL.
+
+### Pagination page size
+
+The backend must support different page sizes, it is the responsibility of the client to send the page size. For now, the client will use 20 as page size  for every operation in the feature set.
+
+### Infinite scroll behavior
+
+When the user almost reaches the bottom of the list, and it is possible based on the last response (no response was sent, or the previous response contained a response with the requested page size), a request must be sent to the backend to retrieve the next page.
+
+### Error handling on backend
+
+If any of the operation fails on the backend, an appropriate response is sent, so the error field is used, and the message contains the identifier of the error from the localization table.
 
 ## Future ideas
 
