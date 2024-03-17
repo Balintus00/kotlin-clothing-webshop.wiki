@@ -6,13 +6,13 @@
 
 The clothing article browsing feature set contains the following screens:
 
-1. Featured Clothing Article Screen
+1. [Featured Clothing Article Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=206%3A781&mode=design&t=8w5J4UQQBSybxu3u-1)
 
-2. Search Clothing Article Screen
+2. [Search Clothing Article Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=208%3A1213&mode=design&t=8w5J4UQQBSybxu3u-1)
 
-3. Clothing Article Search Results Screen
+3. [Clothing Article Search Results Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=208%3A980&mode=design&t=8w5J4UQQBSybxu3u-1)
 
-4. Clothing Article Details Screen
+4. [Clothing Article Details Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=209%3A2512&mode=design&t=8w5J4UQQBSybxu3u-1)
 
 ### Data attributes
 
