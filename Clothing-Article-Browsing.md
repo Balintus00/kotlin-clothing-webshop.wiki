@@ -27,7 +27,6 @@ erDiagram
         string graphicalAppearance "Categorical variable."
         string indexName "Categorical variable."
         string garmentGroupName "Categorical variable."
-        string productGroupName "Categorical variable."
         string description "It can be maximum 4096 characters. Can contain the letters of Hungarian ABC (it includes English ABC), numbers, whitespace, and the following characters: new line, comma,;,.,?,!, single and double quote,#,&,@,(,),-,+,%,=,/. Can't start and end with newline, and two new line characters cannot be adjacent."
         string imageUrl "Contains the article's image's URL. Its origin and the beginning of its path always the same for every entity."
     }
@@ -130,27 +129,6 @@ Possible values of **garmentGroupName** attribute:
 1. Under
 1. Nightwear
 1. Woven/Jersey/Knitted mix Baby
-1. Other
-
-Possible values of **productGroupName** attribute:
-1. Accessories
-1. Bags
-1. Cosmetic
-1. Fun
-1. Furniture
-1. Garment Full body
-1. Garment Lower body
-1. Garment Upper body
-1. Garment and Shoe care
-1. Interior textile
-1. Items
-1. Nightwear
-1. Shoes
-1. Socks & Tights
-1. Stationery
-1. Swimwear
-1. Underwear
-1. Underwear/nightwear
 1. Other
 
 ## Design
