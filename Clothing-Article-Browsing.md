@@ -7,12 +7,35 @@
 The clothing article browsing feature set contains the following screens:
 
 1. [Featured Clothing Article Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=206%3A781&mode=design&t=8w5J4UQQBSybxu3u-1)
+    - The screen is accessible from the top level navigation component.
+    - On this screen the user can see its recommended clothing articles.
+    - The recommendation pages are loaded into the infinite scrolling list.
+    - From here the user can navigate to "Search Clothing Article Screen" using the trailing icon on the top app bar.
+    - From here the user can navigate to "Clothing Article Details Screen" by choosing any clothing article.
 
 2. [Search Clothing Article Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=208%3A1213&mode=design&t=8w5J4UQQBSybxu3u-1)
+    - The screen is accessible from the "Featured Clothing Article Screen".
+    - On this screen, the user can specify what kind of clothing articles it is searching.
+    - The user can choose from the options below:
+        - The user can specify the name or its part of the article it is looking for.
+        - The user can specify the name or its part of the brand of the article it is looking for.
+        - The user can specify the minimum and maximum amount of price of the search clothing articles.
+        - The user can select what kind of categorical attributes (color, shade, graphical appearance, index name, garment group name) must have the searched clothing articles.
+    - The user can navigate back to "Featured Clothing Article Screen" using the back button on the top app bar.
+    - The user can navigate to the "Clothing Article Search Results Screen" after clicking the search button
+        - The button is inactive by default, and becomes active after the user enters valid filter options.
+        - If the user enters invalid filtering options, it must be shown on the screen on the input field or using snackbars, and the button becomes inactive.
 
 3. [Clothing Article Search Results Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=208%3A980&mode=design&t=8w5J4UQQBSybxu3u-1)
+    - The user can find on this screen the results of its previously initiated clothing article search operation.
+    - If the query has many results, the result pages are loaded into the infinite scrolling list.
+    - The user can navigate back from here to "Search Clothing Article Screen" by using the back button on the top app bar.
+    - From here the user can navigate to "Clothing Article Details Screen" by choosing any clothing article.
 
 4. [Clothing Article Details Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=209%3A2512&mode=design&t=8w5J4UQQBSybxu3u-1)
+    - In this screen the user can see every detail of a clothing article.
+    - Using the back button on the top app bar, the user can navigate back to the previous screen.
+    - Using the FAB on the screen, it can add the clothing article to its shopping basket. After the clothing article is added to the basket, the user is navigated to the "Shopping Basket Screen". If the user navigates back from the "Shopping Basket Screen", it is navigated to the "Featured Clothing Article Screen".
 
 ### Data attributes
 
@@ -29,6 +52,18 @@ erDiagram
         string garmentGroupName "Categorical variable."
         string description "It can be maximum 4096 characters. Can contain the letters of Hungarian ABC (it includes English ABC), numbers, whitespace, and the following characters: new line, comma,;,.,?,!, single and double quote,#,&,@,(,),-,+,%,=,/. Can't start and end with newline, and two new line characters cannot be adjacent."
         string imageUrl "Contains the article's image's URL. Its origin and the beginning of its path always the same for every entity."
+    }
+
+    CLOTHING_ARTICLE_SEARCH_PARAMETER {
+        string namePart "Can contain only such characters, that clothing article name can contain, and its maximum possible length is the same as the clothing article name attribute's maximum length."
+        string brandPart "Can contain only such characters, that clothing article brand can contain, and its maximum possible length is the same as the clothing article brand attribute's maximum length."
+        nullableInt minimumPrice "Its minimum and maximum value is the same as the price attribute of clothing article. If maximumPrice is specified, it must be lower or same."
+        nullableInt minimumPrice "Its minimum and maximum value is the same as the price attribute of clothing article. If minimumPrice is specified, it must be higher or same."
+        string[] colors "Must contain valid color values of the color attribute of clothing article."
+        string[] shades "Must contain valid color values of the shade attribute of clothing article."
+        string[] graphicalApperances "Must contain valid color values of the graphicalApperance attribute of clothing article."
+        string[] indexNames "Must contain valid color values of the indexName attribute of clothing article."
+        string[] garmentGroupNames "Must contain valid color values of the garmentGroupName attribute of clothing article."
     }
 ```
 
