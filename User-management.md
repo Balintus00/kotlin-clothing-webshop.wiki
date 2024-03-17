@@ -213,3 +213,10 @@ Input validation must take place always on the backend, and should take place on
 ### Storing the JWT on client side
 
 The JWT must be stored in secure storage or encrypted on the client device.
+
+### Error handling on backend
+
+If any of the operation fails on the backend, it should send an appropriate response according to the type of API.
+
+1. REST API: Proper error code should be sent, and the body should contain the identifier of the error from the localization table.
+2. GraphQL: Error field should be used, and the message should contain the identifier of the error from the localization table.
