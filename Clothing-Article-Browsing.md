@@ -49,11 +49,10 @@ Possible values of **color** attribute:
 13. Pink
 14. Red
 15. Turquoise
-16. Unknown
-17. White
-18. Yellow
-19. Yellowish Green
-20. Undefined
+16. White
+17. Yellow
+18. Yellowish Green
+19. Other
 
 Possible values of **shade** attribute:
 1. Bright
@@ -62,7 +61,7 @@ Possible values of **shade** attribute:
 1. Light
 1. Medium
 1. Medium Dusty
-1. Unknown
+1. Other
 
 Possible values of **graphicalAppearance** attribute:
 1. All over pattern
@@ -94,16 +93,65 @@ Possible values of **graphicalAppearance** attribute:
 1. Stripe
 1. Transparent
 1. Treatment
-1.  Unknown
 
 Possible values of **indexName** attribute:
-1.
+1. Baby Sizes 50-98
+1. Children Accessories
+1. Swimwear
+1. Children Sizes 134-170
+1. Children Sizes 92-140
+1. Divided
+1. Ladies Accessories
+1. Ladieswear
+1. Lingeries/Tights
+1. Menswear
+1. Sport
+1. Other
 
 Possible values of **garmentGroupName** attribute:
-1.
+1. Accessories
+1. Blouses
+1. Dressed
+1. Dresses Ladies
+1. Dresses/Skirts girls
+1. Jersey Basic
+1. Jersey Fancy
+1. Knitwear
+1. Outdoor
+1. Shirts
+1. Shoes
+1. Shorts
+1. Skirts
+1. Socks and Tights
+1. Special Offers
+1. Swimwear
+1. Trousers
+1. Trousers Denim
+1. Under
+1. Nightwear
+1. Woven/Jersey/Knitted mix Baby
+1. Other
 
 Possible values of **productGroupName** attribute:
-1.
+1. Accessories
+1. Bags
+1. Cosmetic
+1. Fun
+1. Furniture
+1. Garment Full body
+1. Garment Lower body
+1. Garment Upper body
+1. Garment and Shoe care
+1. Interior textile
+1. Items
+1. Nightwear
+1. Shoes
+1. Socks & Tights
+1. Stationery
+1. Swimwear
+1. Underwear
+1. Underwear/nightwear
+1. Other
 
 ## Design
 
