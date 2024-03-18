@@ -174,7 +174,175 @@ Possible values of **garmentGroupName** attribute:
 
 ### Localization
 
-TODO
+#### 1. Featured Clothing Article Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+| featured_clothing_article_screen_top_app_bar_title | Featured articles | Kiemelt árucikkek |
+| featured_clothing_article_screen_clothing_article_list_loading_failure_snackbar_text | Failed to load articles | Sikertelen árucikk betöltés |
+
+#### 2. Search Clothing Article Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+| search_clothing_article_screen_top_app_bar_title | Search | Keresés |
+| search_clothing_article_screen_name_text_field_label | Name | Név |
+| search_clothing_article_screen_brand_text_field_label | Brand | Márka |
+| search_clothing_article_screen_minimum_price_text_field_label | Minimum price | Minimális ár |
+| search_clothing_article_screen_maximum_price_text_field_label | Maximum price | Maximális ár |
+| search_clothing_article_screen_search_button_text | Search | Keresés |
+
+#### 3. Clothing Article Search Results Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+| clothing_article_search_results_screen_top_app_bar_title | Results | Találatok |
+| clothing_article_search_results_screen_no_results_text | No appropriate clothing article was found.  | Nem találtunk a keresési feltételeknek megfelelő ruházati árucikket. |
+| clothing_article_search_results_screen_results_list_loading_failure_snackbar_text | Failed to load results | Nem sikerült betölteni a találatokat |
+
+#### 4. Clothing Article Details Screen
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+| clothing_article_details_screen_top_app_bar_title | Details | Részletek |
+| clothing_article_details_screen_brand_name_text | by <brand name> | <brand name> által |
+| clothing_article_details_screen_price_text | <price> HUF | <price> Ft |
+| clothing_article_details_screen_description_label | Description | Részletek |
+
+#### 5. Clothing Article Card Component
+
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+| clothing_article_card_component_button_text | More details | Részletek |
+
+#### 6. Common action names
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+| common_action_name_retry | Retry | Újra |
+
+#### 7. Common clothing article attribute names
+| Identifier | English value | Hungarian value |
+| --- | --- | --- |
+| common_clothing_article_attribute_name_color_label | Color | Szín |
+| common_clothing_article_attribute_name_shade_label | Shade | Árnyalat |
+| common_clothing_article_attribute_name_graphic_apperance_label | Graphic apperance | Megjelenés típus |
+| common_clothing_article_attribute_name_index_name_label | Index name | Részleg |
+| common_clothing_article_attribute_name_garment_group_name_label | Garment group | Ruhacsoport |
+
+#### 8. Clothing article color names
+| Identifier | English value    | Hungarian value   |
+|------------|------------------|-------------------|
+| clothing_article_colors_beige         | Beige            | Bézs            |
+| clothing_article_colors_black         | Black            | Fekete          |
+| clothing_article_colors_blue          | Blue             | Kék             |
+| clothing_article_colors_bluish_green  | Bluish Green     | Kékes Zöld      |
+| clothing_article_colors_brown         | Brown            | Barna           |
+| clothing_article_colors_green         | Green            | Zöld            |
+| clothing_article_colors_grey          | Grey             | Szürke          |
+| clothing_article_colors_khaki_green   | Khaki Green      | Khaki Zöld      |
+| clothing_article_colors_lilac_purple  | Lilac Purple     | Lila            |
+| clothing_article_colors_metal         | Metal            | Fém             |
+| clothing_article_colors_mole          | Mole             | Mole            |
+| clothing_article_colors_orange        | Orange           | Narancssárga    |
+| clothing_article_colors_pink          | Pink             | Rózsaszín       |
+| clothing_article_colors_red           | Red              | Piros           |
+| clothing_article_colors_turquoise     | Turquoise        | Tükörkék        |
+| clothing_article_colors_white         | White            | Fehér           |
+| clothing_article_colors_yellow        | Yellow           | Sárga           |
+| clothing_article_colors_yellowish_green| Yellowish Green  | Sárgás Zöld     |
+| clothing_article_colors_other         | Other            | Egyéb           |
+
+#### 9. Clothing article shade names
+
+| Identifier                      | English value | Hungarian value |
+|---------------------------------|---------------|-----------------|
+| clothing_article_shades_bright  | Bright        | Világos         |
+| clothing_article_shades_dark    | Dark          | Sötét           |
+| clothing_article_shades_dusty_light | Dusty Light | Poros Világos   |
+| clothing_article_shades_light   | Light         | Világos         |
+| clothing_article_shades_medium  | Medium        | Közepes         |
+| clothing_article_shades_medium_dusty | Medium Dusty | Közepes Poros  |
+| clothing_article_shades_other   | Other         | Egyéb           |
+
+#### 10. Clothing article graphical appearance names
+
+| Identifier                           | English value        | Hungarian value   |
+|--------------------------------------|----------------------|-------------------|
+| clothing_article_graphical_appearance_all_over_pattern   | All over pattern   | Összes minta     |
+| clothing_article_graphical_appearance_application_3d     | Application/3D     | Alkalmazás/3D    |
+| clothing_article_graphical_appearance_argyle              | Argyle             | Argyle            |
+| clothing_article_graphical_appearance_chambray            | Chambray           | Chambray          |
+| clothing_article_graphical_appearance_check               | Check              | Kockás            |
+| clothing_article_graphical_appearance_colour_blocking    | Colour blocking    | Szín blokkolás    |
+| clothing_article_graphical_appearance_contrast            | Contrast           | Kontraszt         |
+| clothing_article_graphical_appearance_denim               | Denim              | Farmer            |
+| clothing_article_graphical_appearance_dot                 | Dot                | Pöttyös          |
+| clothing_article_graphical_appearance_embroidery          | Embroidery         | Hímzés            |
+| clothing_article_graphical_appearance_front_print         | Front print        | Első nyomtatás   |
+| clothing_article_graphical_appearance_glittering_metallic| Glittering/Metallic| Csillámló/Fém     |
+| clothing_article_graphical_appearance_hologram           | Hologram           | Hologram          |
+| clothing_article_graphical_appearance_jacquard           | Jacquard           | Jacquard          |
+| clothing_article_graphical_appearance_lace               | Lace               | Csipke            |
+| clothing_article_graphical_appearance_melange            | Melange            | Melange           |
+| clothing_article_graphical_appearance_mesh               | Mesh               | Háló              |
+| clothing_article_graphical_appearance_metallic           | Metallic           | Fémek             |
+| clothing_article_graphical_appearance_mixed_solid_pattern| Mixed solid/pattern| Vegyes szilárd/minta|
+| clothing_article_graphical_appearance_neps               | Neps               | Neps              |
+| clothing_article_graphical_appearance_other_pattern      | Other pattern      | Egyéb minta       |
+| clothing_article_graphical_appearance_other_structure    | Other structure    | Egyéb szerkezet   |
+| clothing_article_graphical_appearance_placement_print    | Placement print    | Helyezési nyomtatás|
+| clothing_article_graphical_appearance_sequin             | Sequin             | Flitter           |
+| clothing_article_graphical_appearance_slub               | Slub               | Slub              |
+| clothing_article_graphical_appearance_solid              | Solid              | Szilárd           |
+| clothing_article_graphical_appearance_stripe             | Stripe             | Csík             |
+| clothing_article_graphical_appearance_transparent        | Transparent        | Átlátszó         |
+| clothing_article_graphical_appearance_treatment          | Treatment          | Kezelés          |
+
+#### 11. Clothing article index names
+
+| Identifier                           | English value        | Hungarian value     |
+|--------------------------------------|----------------------|---------------------|
+| clothing_article_index_name_baby_sizes_50_98          | Baby Sizes 50-98       | Baba Méretek 50-98   |
+| clothing_article_index_name_children_accessories     | Children Accessories   | Gyermek Kiegészítők  |
+| clothing_article_index_name_swimwear                 | Swimwear               | Fürdőruha             |
+| clothing_article_index_name_children_sizes_134_170   | Children Sizes 134-170 | Gyermek Méretek 134-170 |
+| clothing_article_index_name_children_sizes_92_140    | Children Sizes 92-140  | Gyermek Méretek 92-140  |
+| clothing_article_index_name_divided                  | Divided                | Osztott               |
+| clothing_article_index_name_ladies_accessories       | Ladies Accessories     | Női Kiegészítők       |
+| clothing_article_index_name_ladieswear               | Ladieswear             | Női Ruházat           |
+| clothing_article_index_name_lingeries_tights         | Lingeries/Tights       | Alsónemű/Harisnya     |
+| clothing_article_index_name_menswear                 | Menswear               | Férfiruházat          |
+| clothing_article_index_name_sport                    | Sport                  | Sport                 |
+| clothing_article_index_name_other                   | Other                  | Egyéb                 |
+
+#### 12. Clothing article garment group names
+
+| Identifier                                  | English value               | Hungarian value          |
+|---------------------------------------------|-----------------------------|--------------------------|
+| clothing_article_garment_group_name_accessories       | Accessories                | Kiegészítők              |
+| clothing_article_garment_group_name_blouses          | Blouses                    | Blúzok                   |
+| clothing_article_garment_group_name_dressed          | Dressed                    | Ruha                     |
+| clothing_article_garment_group_name_dresses_ladies   | Dresses Ladies             | Női Ruha                 |
+| clothing_article_garment_group_name_dresses_skirts_girls | Dresses/Skirts girls   | Lány Ruha/Szoknya         |
+| clothing_article_garment_group_name_jersey_basic     | Jersey Basic               | Alapvető Jersey          |
+| clothing_article_garment_group_name_jersey_fancy     | Jersey Fancy               | Divatos Jersey           |
+| clothing_article_garment_group_name_knitwear         | Knitwear                   | Kötött Ruha               |
+| clothing_article_garment_group_name_outdoor          | Outdoor                    | Kültéri                  |
+| clothing_article_garment_group_name_shirts           | Shirts                     | Ing                      |
+| clothing_article_garment_group_name_shoes            | Shoes                      | Cipő                     |
+| clothing_article_garment_group_name_shorts           | Shorts                     | Rövidnadrág              |
+| clothing_article_garment_group_name_skirts           | Skirts                     | Szoknya                   |
+| clothing_article_garment_group_name_socks_and_tights | Socks and Tights           | Zokni és Harisnya        |
+| clothing_article_garment_group_name_special_offers   | Special Offers             | Különleges Ajánlatok     |
+| clothing_article_garment_group_name_swimwear        | Swimwear                   | Fürdőruha                |
+| clothing_article_garment_group_name_trousers        | Trousers                   | Nadrág                   |
+| clothing_article_garment_group_name_trousers_denim  | Trousers Denim             | Farmer Nadrág            |
+| clothing_article_garment_group_name_under           | Under                      | Alsónemű                 |
+| clothing_article_garment_group_name_nightwear       | Nightwear                  | Éjjeli Ruha              |
+| clothing_article_garment_group_name_woven_jersey_knitted_mix_baby | Woven/Jersey/Knitted mix Baby | Szövött/Jersey/Kötött keverék Baba |
+| clothing_article_garment_group_name_other           | Other                      | Egyéb                    |
+
+\* the parts marked between <> characters must be replaced with appropriate dynamic values on the client
 
 ## Design
 
@@ -206,6 +374,7 @@ When the user almost reaches the bottom of the list, and it is possible based on
 
 If any of the operation fails on the backend, an appropriate response is sent, so the error field is used, and the message contains the identifier of the error from the localization table.
 
-## Future ideas
+## Improvement ideas for the future
 
 - Support available sizes
+- Support sharing clothing articles
