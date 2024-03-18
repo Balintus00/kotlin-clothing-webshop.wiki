@@ -212,7 +212,7 @@ Input validation must take place always on the backend, and should take place on
 
 ### Storing the JWT on client side
 
-The JWT must be stored in secure storage or encrypted on the client device.
+The JWT should be stored with the highest possible security on the client side.
 
 ### Error handling on backend
 
