@@ -12,6 +12,7 @@ The clothing article browsing feature set contains the following screens:
     - The screen is accessible from the top level navigation component.
     - On this screen the user can see its recommended clothing articles.
     - The recommendation pages are loaded into the infinite scrolling list.
+    - If the article loading fails, the user is notified with a non-dismissive snackbar. The snackbar contains retry action.
     - From here the user can navigate to "Search Clothing Article Screen" using the trailing icon on the top app bar.
     - From here the user can navigate to "Clothing Article Details Screen" by choosing any clothing article.
 
@@ -31,13 +32,16 @@ The clothing article browsing feature set contains the following screens:
 3. [Clothing Article Search Results Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=208%3A980&mode=design&t=8w5J4UQQBSybxu3u-1)
     - The user can find on this screen the results of its previously initiated clothing article search operation.
     - If the query has many results, the result pages are loaded into the infinite scrolling list.
+    - If the article loading fails, the user is notified with a non-dismissive snackbar. The snackbar contains retry action.
     - The user can navigate back from here to "Search Clothing Article Screen" by using the back button on the top app bar.
     - From here the user can navigate to "Clothing Article Details Screen" by choosing any clothing article.
 
 4. [Clothing Article Details Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=209%3A2512&mode=design&t=8w5J4UQQBSybxu3u-1)
     - In this screen the user can see every detail of a clothing article.
     - Using the back button on the top app bar, the user can navigate back to the previous screen.
+    - If the article loading fails, the user is notified with a non-dismissive snackbar. The snackbar contains retry action.
     - Using the FAB on the screen, it can add the clothing article to its shopping basket. After the clothing article is added to the basket, the user is navigated to the "Shopping Basket Screen". If the user navigates back from the "Shopping Basket Screen", it is navigated to the "Featured Clothing Article Screen".
+    - If the "Add to basket operation fails" (that can be initiated with the FAB), the user is notified with a dismissive snackbar, and no navigation happens.
 
 ### Data attributes
 
