@@ -28,6 +28,7 @@ The clothing article browsing feature set contains the following screens:
     - The user can navigate to the "Clothing Article Search Results Screen" after clicking the search button
         - The button is inactive by default, and becomes active after the user enters valid filter options.
         - If the user enters invalid filtering options, it must be shown on the screen on the input field or using snackbars, and the button becomes inactive.
+    - If the user navigates back from the "Clothing Article Search Results Screen", the previous filtering options must be displayed
 
 3. [Clothing Article Search Results Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=208%3A980&mode=design&t=8w5J4UQQBSybxu3u-1)
     - The user can find on this screen the results of its previously initiated clothing article search operation.
@@ -199,6 +200,8 @@ Possible values of **garmentGroupName** attribute:
 | clothing_article_search_results_screen_top_app_bar_title | Results | Találatok |
 | clothing_article_search_results_screen_no_results_text | No appropriate clothing article was found.  | Nem találtunk a keresési feltételeknek megfelelő ruházati árucikket. |
 | clothing_article_search_results_screen_results_list_loading_failure_snackbar_text | Failed to load results | Nem sikerült betölteni a találatokat |
+| clothing_article_search_results_screen_no_results_description | No appropriate clothing article was found. | Nem találtunk megfelelő ruházati árucikket. |
+| clothing_article_search_results_screen_no_results_back_button_text | Change filter | Szűrés megváltoztatása |
 
 #### 4. Clothing Article Details Screen
 
