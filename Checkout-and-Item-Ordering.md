@@ -10,9 +10,7 @@ With the "Checkout and Item Ordering" feature set, the user can place items into
 
 #### 2. Order Finalization Screen
 
-#### 3. Basket Conflict Resolution Screen
-
-#### 4. Purchase History Screen
+#### 3. Purchase History Screen
 
 ## Design
 
