@@ -49,7 +49,7 @@ erDiagram
 
     ORDER }o--|| CUSTOMER : owner
     ORDER }o--|| LOCATION : destination
-    ORDER }|--|{ ORDER_ITEM : contents "1 Order can contain maximum 64 items."
+    ORDER }|--|{ ORDER_ITEM : contents "1 Order can contain maximum 20 items."
 ```
 
 ### Localization
@@ -102,21 +102,25 @@ erDiagram
 
 The backend provides the following operations:
 
-1. Get basket
-    - TODO
+1. Place item into basket
+    - Places the order item into the basket. If the basket is full, or the order item is invalid, the operation returns with error.
 
-2. Remove item from basket
-    - TODO
+2. Get basket
+    - Get the contents of the basket.
 
-3. Place order
-    - TODO
+3. Remove item from basket
+    - Removes order item from basket.
 
-4. Get order history
-    - TODO
+4. Place order
+    - Client can send order items and location to place an order. The ordered items are removed from the basket.
+
+5. Get order history
+    - Client can retrieve paginated order history.
+    - Resource are sent in descending order by placement date time.
 
 ### Order finalization process
 
-TODO
+When the client sends the order finalization request, it sends the IDs of order items, that was in the basket, when the basket's content was queried previously. The goal of this rule, is to provide a roughly well-functioning and simple solution to race conditions on the basket. This solution probably contains faults, so it should be improved further later.
 
 ### Network protocol
 
@@ -125,3 +129,7 @@ Every operation of the backend is available using GraphQL.
 ### Pagination page size
 
 The backend must support different page sizes, it is the responsibility of the client to send the page size. For now, the client will use 20 as page size  for every operation in the feature set.
+
+## Improvement ideas for the future
+
+- Improve order finalization process race condition handling
