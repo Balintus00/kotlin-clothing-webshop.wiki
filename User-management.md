@@ -190,13 +190,14 @@ To access protected endpoints that requires the user to authenticate itself, the
 
 ### Network communication
 
-The login, registration and logout endpoints are simple HTTP endpoints. The user modification can be done using a GraphQL Mutation. The bearer token is sent back in the response body after successful login or registration.
+The login, registration, logout, user modification endpoints are simple HTTP endpoints. The bearer token is sent back in the response body after successful login or registration.
 
 #### HTTP endpoints
 
-1. Login: `/user/login`
-2. Register: `/user/register`
-3. Logout: `/user/logout`
+1. Login: POST `/user/login`
+2. Register: POST `/user/register`
+3. Logout: POST `/user/logout`
+4. Modify user: PUT `/user`
 
 ### Storing the password on the backend
 
@@ -206,17 +207,10 @@ Passwords should be stored as hashes. In this case BCrypt will be used to create
 
 After a user logs out, its token should be added to a blacklist. This blacklist must be persisted on the backend. To maintain this blacklist, a task must run on the backend daily, that removes expired blacklisted tokens.
 
-### Input validation
-
-Input validation must take place always on the backend, and should take place on the client. The reason why it should take place on the frontend too, is to reduce the load on the backend somewhat.
-
 ### Storing the JWT on client side
 
 The JWT should be stored with the highest possible security on the client side.
 
 ### Error handling on backend
 
-If any of the operation fails on the backend, it should send an appropriate response according to the type of API.
-
-1. REST API: Proper error code should be sent, and the body should contain the identifier of the error from the localization table.
-2. GraphQL: Error field should be used, and the message should contain the identifier of the error from the localization table.
+If any of the operation fails on the backend, it should send an appropriate response according to the type of API. Proper error code should be sent, and the body should contain the identifier of the error from the localization table, if that error is defined.
