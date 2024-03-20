@@ -50,7 +50,7 @@ The clothing article browsing feature set contains the following screens:
 erDiagram
     CLOTHING_ARTICLE {
         string name PK "Must be at least 1 character, maximum 64 characters long. Can contain the letters of Hungarian ABC (it includes English ABC), numbers, whitespace and the following characters: comma,;,.,?,!, single and double quote,#,&,@,(,),-,+,%,=,/.."
-        int price "The price of the article in HUF. Minimum value is 500, maximum value is 5.000.000."
+        int price "The price of the article in HUF. Minimum value is 500, maximum value is 250.000."
         string brand PK "Must be at least 1 character, maximum 64 characters long. Can contain the letters of Hungarian ABC (it includes English ABC), numbers and whitespace."
         string color "Categorical variable."
         string shade "Categorical variable."
