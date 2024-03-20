@@ -12,6 +12,10 @@ To improve usability [Material3](https://m3.material.io/) style is used to desig
 
 A client can send **maximum 100 request per minute to the backend.**
 
+### Input validation
+
+Input validation must take place always on the backend, and should take place on the client. Input validation must always take place on the backend, because the clients can't be trusted. The reason why it should take place on the frontend too, is to reduce the load on the backend somewhat.
+
 ## Client specific requirements
 
 ### Supported languages
