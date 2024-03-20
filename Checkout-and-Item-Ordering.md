@@ -31,7 +31,7 @@ erDiagram
     ORDER_ITEM {
         string ID PK
         string name "Must be at least 1 character, maximum 64 characters long. Can contain the letters of Hungarian ABC (it includes English ABC), numbers, whitespace and the following characters: comma,;,.,?,!, single and double quote,#,&,@,(,),-,+,%,=,/. ."
-        string price "Minimum value is 500, maximum value is 5.000.000."
+        string price "Minimum value is 500, maximum value is 250.000."
         string imageUrl
     }
     LOCATION {
