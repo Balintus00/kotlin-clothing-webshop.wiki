@@ -25,6 +25,38 @@ With the "Checkout and Item Ordering" feature set, the user can place items into
     - The user can see its previous orders listed on this screen.
     - The orders are loaded in an infinite scrolling list with pagination.
 
+### Data attributes
+
+```mermaid
+erDiagram
+    ORDER_ITEM {
+        string ID PK
+        string name "Must be at least 1 character, maximum 64 characters long. Can contain the letters of Hungarian ABC (it includes English ABC), numbers, whitespace and the following characters: comma,;,.,?,!, single and double quote,#,&,@,(,),-,+,%,=,/. ."
+        string price "Minimum value is 500, maximum value is 5.000.000."
+        string imageUrl
+    }
+    LOCATION {
+        string country PK "Can contain Hungarian ABC letters (contains English ABC), and whitespace. Minimum length is 1, maximum length is 64. Whitespace cannot be first and last letter, exactly one can be between two other characters."
+        string city PK "Can contain Hungarian ABC letters (contains English ABC), and whitespace. Minimum length is 1, maximum length is 128. Whitespace cannot be first and last letter, exactly one can be between two other characters."
+        string street PK "Can contain Hungarian ABC letters (contains English ABC), whitespace and numbers, and the following special characters: /.-. Minimum length is 1, maximum length is 256. Whitespace cannot be first and last letter, exactly one can be between two other characters."
+    }
+    CUSTOMER {
+        string ID PK
+    }
+    ORDER {
+        string ID PK
+        string placementDateTime
+    }
+
+    ORDER }o--|| CUSTOMER : owner
+    ORDER }o--|| LOCATION : destination
+    ORDER }|--|{ ORDER_ITEM : contents
+```
+
+### Localization
+
+TODO
+
 ## Design
 
 TODO
