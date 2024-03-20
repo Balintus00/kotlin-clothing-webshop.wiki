@@ -82,7 +82,7 @@ erDiagram
 | Identifier | English value | Hungarian value |
 | --- | --- | --- |
 | purchase_history_screen_top_app_bar_title | Purchase history | Vásárlási előzmények |
-| purchase_history_screen_order_placement_date_time_format | <year>.<month>.<day> <hour>:<minute> |
+| purchase_history_screen_order_placement_date_time_format | <year>.<month>.<day> <hour>:<minute> | <year>.<month>.<day> <hour>:<minute> |
 | purchase_history_screen_contained_item_count_of_order_label | <count> items | <count> árucikk |
 | purchase_history_screen_history_loading_failure_error_message | Failed to load history! | Nem sikerült betölteni az előzményeket! |
 
