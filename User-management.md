@@ -73,7 +73,7 @@ erDiagram
     USER {
         string username PK "Can contain letters of Hungarian ABC (that includes English ABC). Can contain numbers. At least 3, maximum 63 characters long."
         string email UK "It contains a single @ character. It doesn't contain null bytes, backtick and single or double quotes. The domain part contains only letters, number, hyphens and periods (.). The local part (before the @ delimiter) contains maximum 63 characters, and the total length can be maximum 254 character long."
-        string password "Can contain any printable Unicode character. At least 12 and maximum 125 characters long."
+        string password "At least 12 and maximum 125 characters long."
         string firstName "Can contain letters of Hungarian ABC (that includes the English ABC). At least 3 and maximum 63 characters long."
         string lastName "Can contain letters of Hungarian ABC (that includes the English ABC) and the following characters: -'. At least 3 and maximum 63 characters long."
         string dateOfBirth "Earliest possible value is 1900 January 1, last possible value is 8 years before current UTC+0 date"
