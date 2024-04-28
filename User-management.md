@@ -71,11 +71,11 @@ The user management feature set contains the following screens:
 ```mermaid
 erDiagram
     USER {
-        string username PK "Can contain letters of Hungarian ABC (that includes English ABC). Can contain numbers. At least 3, maximum 64 characters long."
+        string username PK "Can contain letters of Hungarian ABC (that includes English ABC). Can contain numbers. At least 3, maximum 63 characters long."
         string email UK "It contains a single @ character. It doesn't contain null bytes, backtick and single or double quotes. The domain part contains only letters, number, hyphens and periods (.). The local part (before the @ delimiter) contains maximum 63 characters, and the total length can be maximum 254 character long."
-        string password "Can contain any printable Unicode character. At least 12 and maximum 64 characters long."
-        string firstName "Can contain letters of Hungarian ABC (that includes the English ABC). At least 3 and maximum 64 characters long."
-        string lastName "Can contain letters of Hungarian ABC (that includes the English ABC) and the following characters: -'. At least 3 and maximum 64 characters long."
+        string password "Can contain any printable Unicode character. At least 12 and maximum 63 characters long."
+        string firstName "Can contain letters of Hungarian ABC (that includes the English ABC). At least 3 and maximum 63 characters long."
+        string lastName "Can contain letters of Hungarian ABC (that includes the English ABC) and the following characters: -'. At least 3 and maximum 63 characters long."
         string dateOfBirth "Earliest possible value is 1900 January 1, last possible value is 8 years before current UTC+0 date"
     }
 ```
@@ -156,19 +156,19 @@ erDiagram
 | --- | --- | --- |
 | error_message_network_error | Network error | Hálózati hiba |
 | error_message_username_too_short | Username must at least 3 characters long! | A felhasználónévnek legalább 3 karaktert tartalmaznia kell! |
-| error_message_username_too_long | Username can contain maximum 64 characters! | A felhasználónév maximum 64 karaktert tartalmazhat! |
+| error_message_username_too_long | Username can contain maximum 63 characters! | A felhasználónév maximum 63 karaktert tartalmazhat! |
 | error_message_username_invalid_character | Username can only contain English and Hungarian ABC letters and numbers! | A felhasználónév csak a magyar ABC betűit és számokat tartalmazhat! |
 | error_message_username_taken | The chosen username is already taken! | A választott felhasználónév már foglalt! |
 | error_message_email_address_invalid | Invalid email address | Nem megfelelő email-cím! |
 | error_message_email_taken | The chosen email address is already taken! | A választott email-cím már foglalt! |
 | error_message_password_too_short | Password must be at least 12 characters long! | A jelszó legalább 12 karakter hosszú kell legyen! |
-| error_message_password_too_long | Password can be maximum 64 characters long! | A jelszó maximum 64 karakter hosszú lehet! |
+| error_message_password_too_long | Password can be maximum 63 characters long! | A jelszó maximum 63 karakter hosszú lehet! |
 | error_message_password_invalid_character | Password contains invalid character! | A jelszó nem megengedett karaktert tartalmaz! |
 | error_message_first_name_too_short | First name must be at least 3 characters long! | A keresztnévnek minimum 3 karakter hosszúnak kell lennie! |
-| error_message_first_name_too_long | First name can be maximum 64 characters long! | A keresztnév maximum 64 karakter hosszú lehet! |
+| error_message_first_name_too_long | First name can be maximum 63 characters long! | A keresztnév maximum 63 karakter hosszú lehet! |
 | error_message_first_name_contains_illegal_character | First name can contain only the letters of English and Hungarian ABC! | A keresztnév csak a magyar ABC betűit tartalmazhatja! |
 | error_message_last_name_too_short | Last name must be at least 3 characters long! | A vezetéknévnek minimum 3 karakter hosszúnak kell lennie! |
-| error_message_last_name_too_long | Last name can be maximum 64 characters long! | A vezetéknév maximum 64 karakter hosszú lehet! |
+| error_message_last_name_too_long | Last name can be maximum 63 characters long! | A vezetéknév maximum 63 karakter hosszú lehet! |
 | error_message_last_name_contains_illegal_character | Last name can contain only the letters of English and Hungarian ABC and ' and -! | A keresztnév csak a magyar ABC betűit tartalmazhatja és a ' és - karaktereket! |
 | error_message_date_of_birth_too_old_date | The oldest selectable date is 1900 January 1! | A legrégebbi választható dátum 1900. január 1.! |
 | error_message_date_of_birth_too_recent_date | The newest selectable date is <current date - 8 years>! | A legrégebbi választható <jelenlegi dátum - 8 év>! |
