@@ -71,7 +71,8 @@ The user management feature set contains the following screens:
 ```mermaid
 erDiagram
     USER {
-        string username PK "Can contain letters of Hungarian ABC (that includes English ABC). Can contain numbers. At least 3, maximum 63 characters long."
+        string ID PK
+        string username UK "Can contain letters of Hungarian ABC (that includes English ABC). Can contain numbers. At least 3, maximum 63 characters long."
         string email UK "It contains a single @ character. It doesn't contain null bytes, backtick and single or double quotes. The domain part contains only letters, number, hyphens and periods (.). The local part (before the @ delimiter) contains maximum 63 characters, and the total length can be maximum 254 character long."
         string password "At least 12 and maximum 127 characters long."
         string firstName "Can contain letters of Hungarian ABC (that includes the English ABC). At least 3 and maximum 63 characters long."
@@ -180,11 +181,7 @@ erDiagram
 ### Authentication token
 
 The token that confirms the identity of the user and authorizes it to access protected operations is a JWT. The JWT contains the following user data:
-- first name
-- last name
-- date of birth
-- username
-- email address
+- user ID
 
 To access protected endpoints that requires the user to authenticate itself, the user must include its JWT as a Bearer Authentication Token. The JWT is signed with HMAC-SHA256 algorithm.
 
