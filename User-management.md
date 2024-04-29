@@ -73,7 +73,7 @@ erDiagram
     USER {
         string username PK "Can contain letters of Hungarian ABC (that includes English ABC). Can contain numbers. At least 3, maximum 63 characters long."
         string email UK "It contains a single @ character. It doesn't contain null bytes, backtick and single or double quotes. The domain part contains only letters, number, hyphens and periods (.). The local part (before the @ delimiter) contains maximum 63 characters, and the total length can be maximum 254 character long."
-        string password "At least 12 and maximum 125 characters long."
+        string password "At least 12 and maximum 127 characters long."
         string firstName "Can contain letters of Hungarian ABC (that includes the English ABC). At least 3 and maximum 63 characters long."
         string lastName "Can contain letters of Hungarian ABC (that includes the English ABC) and the following characters: -'. At least 3 and maximum 63 characters long."
         string dateOfBirth "Earliest possible value is 1900 January 1, last possible value is 8 years before current UTC+0 date"
@@ -162,7 +162,7 @@ erDiagram
 | error_message_email_address_invalid | Invalid email address | Nem megfelelő email-cím! |
 | error_message_email_taken | The chosen email address is already taken! | A választott email-cím már foglalt! |
 | error_message_password_too_short | Password must be at least 12 characters long! | A jelszó legalább 12 karakter hosszú kell legyen! |
-| error_message_password_too_long | Password can be maximum 125 characters long! | A jelszó maximum 125 karakter hosszú lehet! |
+| error_message_password_too_long | Password can be maximum 127 characters long! | A jelszó maximum 127 karakter hosszú lehet! |
 | error_message_password_invalid_character | Password contains invalid character! | A jelszó nem megengedett karaktert tartalmaz! |
 | error_message_first_name_too_short | First name must be at least 3 characters long! | A keresztnévnek minimum 3 karakter hosszúnak kell lennie! |
 | error_message_first_name_too_long | First name can be maximum 63 characters long! | A keresztnév maximum 63 karakter hosszú lehet! |
