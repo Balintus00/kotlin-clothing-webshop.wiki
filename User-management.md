@@ -194,7 +194,8 @@ The login, registration, logout, user modification endpoints are simple HTTP end
 1. Login: POST `/user/login`
 2. Register: POST `/user/register`
 3. Logout: POST `/user/logout`
-4. Modify user: PUT `/user`
+4. Get user details: GET `/user`
+5. Modify user: PUT `/user`
 
 ### Storing the password on the backend
 
