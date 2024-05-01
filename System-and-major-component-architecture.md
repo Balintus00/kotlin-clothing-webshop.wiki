@@ -124,10 +124,6 @@ block-beta
   class Backend back
 ```
 
-### Modularization
-
-Different features should be placed into a separate modules, let's call these feature modules. Each feature module should have a package hierarchy, that corresponds to the component's layered architecture.
-
 ## Database
 
 The monolithic backend will connect to a single database. The database is a PostgreSQL instance.
