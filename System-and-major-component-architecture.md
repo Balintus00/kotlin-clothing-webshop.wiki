@@ -25,8 +25,9 @@ The backend is monolithic component. It implements layered architecture with 4 l
     - Contains the implementation of the published API, and the DTOs. Depends on Domain layer.
 2. Domain layer
     - Contains business logic implementation. It has two types of classes, Services and Domain models.
-3. Repository layer
+3. Repository layer (Optional)
     - Contains the implementation of the logic of handling multiple data sources. Depends on the Domain layer.
+    - For features, where one data source is used, this layer should be omitted.
 4. Data source layer
     - Contains the implementation of specific data source usage and communication.
 
