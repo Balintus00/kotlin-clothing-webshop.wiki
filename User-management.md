@@ -7,6 +7,7 @@ Some features requires the user to authenticate itself. With the user management
 - log in
 - log out
 - modify its account
+- delete its account
 - access authenticated user only features
 
 ### Screens
@@ -196,6 +197,7 @@ The login, registration, logout, user modification endpoints are simple HTTP end
 3. Logout: POST `/user/logout`
 4. Get user details: GET `/user`
 5. Modify user: PUT `/user`
+6. Delete user: DELETE `/user`
 
 ### Storing the password on the backend
 
