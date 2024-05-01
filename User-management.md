@@ -201,7 +201,7 @@ The login, registration, logout, user modification endpoints are simple HTTP end
 
 ### Storing the password on the backend
 
-Passwords should be stored as hashes. In this case BCrypt will be used to create the password hashes.
+Passwords should be stored as hashes. In this case Argon2 will be used to create the password hashes.
 
 ### Handling logout
 
