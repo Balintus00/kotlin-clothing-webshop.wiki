@@ -71,6 +71,8 @@ The user management feature set contains the following screens:
 
 ```mermaid
 erDiagram
+    USER ||--o{ JWT
+
     USER {
         string ID PK
         string username UK "Can contain letters of Hungarian ABC (that includes English ABC). Can contain numbers. At least 3, maximum 63 characters long."
@@ -79,6 +81,11 @@ erDiagram
         string firstName "Can contain letters of Hungarian ABC (that includes the English ABC). At least 3 and maximum 63 characters long."
         string lastName "Can contain letters of Hungarian ABC (that includes the English ABC) and the following characters: -'. At least 3 and maximum 63 characters long."
         string dateOfBirth "Earliest possible value is 1900 January 1, last possible value is 8 years before current UTC+0 date"
+    }
+
+    JWT {
+        string JTI PK
+        bool isValid
     }
 ```
 
