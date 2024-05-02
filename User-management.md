@@ -71,7 +71,7 @@ The user management feature set contains the following screens:
 
 ```mermaid
 erDiagram
-    USER ||--o{ JWT
+    USER ||--o{ AuthenticationToken : tokens
 
     USER {
         string ID PK
@@ -83,8 +83,9 @@ erDiagram
         string dateOfBirth "Earliest possible value is 1900 January 1, last possible value is 8 years before current UTC+0 date"
     }
 
-    JWT {
-        string JTI PK
+    AuthenticationToken {
+        string ID PK
+        string expirationDateTime
         bool isValid
     }
 ```
