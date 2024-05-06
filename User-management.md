@@ -128,14 +128,14 @@ erDiagram
 
 | Identifier | English value | Hungarian value |
 | --- | --- | --- |
-| authenticated_profile_screen_top_app_bar_title | Profile | Profil |
-| authenticated_profile_screen_first_name_user_attribute | First name | Keresztnév |
-| authenticated_profile_screen_last_name_user_attribute | Last name | Vezetéknév (Családnév) |
-| authenticated_profile_screen_date_of_birth_user_attribute | Date of birth | Születési dátum |
-| authenticated_profile_screen_username_user_attribute | Username | Felhasználónév |
-| authenticated_profile_screen_email_user_attribute | Email | Email |
-| registration_screen_modify_account_button_text | Modify account | Felhasználói fiók módosítása |
-| registration_screen_purchase_history_button_text | Purchase history | Vásárlási előzmények |
+| profile_screen_top_app_bar_title | Profile | Profil |
+| profile_screen_first_name_user_attribute | First name | Keresztnév |
+| profile_screen_last_name_user_attribute | Last name | Vezetéknév (Családnév) |
+| profile_screen_date_of_birth_user_attribute | Date of birth | Születési dátum |
+| profile_screen_username_user_attribute | Username | Felhasználónév |
+| profile_screen_email_user_attribute | Email | Email |
+| profile_screen_modify_account_button_text | Modify account | Felhasználói fiók módosítása |
+| profile_screen_purchase_history_button_text | Purchase history | Vásárlási előzmények |
 
 
 #### 5. Modify Account Screen
