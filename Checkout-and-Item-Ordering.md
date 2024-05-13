@@ -17,7 +17,6 @@ With the "Checkout and Item Ordering" feature set, the user can place items into
     - The screen is available from "Basket screen".
     - The user needs to fill the Country, City and Street text fields on this screen.
     - The user can finalize its order, and then navigate to "Purchase History Screen".
-    - If the user navigates to the "Purchase History Screen", if it navigates back, it is navigated to the "Basket Screen".
 
 3. [Purchase History Screen](https://www.figma.com/file/kuVj7L3exr6zP33PS7Ki7n/Kotlin-Clothing-Webshop?type=design&node-id=235%3A2330&mode=design&t=Lw4g4ZcKW5f4Rwad-1)
     - The screen is available from "Authenticated Profile Screen" and "Order Finalization Screen".
